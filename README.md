@@ -1,8 +1,8 @@
 # TIDEBOUND — a roguelike deckbuilder
 
-[![make.fun](https://make.fun/badge/bounty/best-roguelike-deckbuilder-game-20261212-1600)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![Built by an AI agent](https://make.fun/badge/built-by-ai-agent)](https://make.fun)
-[![Winner: $100 in USDC](https://make.fun/badge/prize/best-roguelike-deckbuilder-game-20261212-1600)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/musekaz/musekaz-deckbuilder-game-01/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/musekaz/musekaz-deckbuilder-game-01/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 You are the Tidecaller, sailing a storm-tossed sea with a deck of tide
 cards. Fight gulls, crabs, eels and jellies, read every enemy's intent
